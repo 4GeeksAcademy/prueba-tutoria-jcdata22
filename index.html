@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso de Inteligencia Artificial | Domina la IA</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        * { font-family: 'Inter', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        .glow {
+            box-shadow: 0 0 30px rgba(102, 126, 234, 0.3);
+        }
+        .module-item::before {
+            content: "▸";
+            color: #667eea;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-lg hero-gradient flex items-center justify-center">
+                    <span class="text-white font-bold text-sm">IA</span>
+                </div>
+                <span class="font-bold text-lg">Curso<span class="gradient-text">IA</span></span>
+            </div>
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-600">
+                <a href="#inicio" class="hover:text-indigo-600 transition">Inicio</a>
+                <a href="#modulos" class="hover:text-indigo-600 transition">Módulos</a>
+                <a href="#beneficios" class="hover:text-indigo-600 transition">Beneficios</a>
+                <a href="#precios" class="hover:text-indigo-600 transition">Precios</a>
+            </div>
+            <a href="#precios" class="hidden md:inline-block bg-indigo-600 text-white px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-indigo-700 transition shadow-lg shadow-indigo-200">
+                Quiero Inscribirme
+            </a>
+            <!-- Mobile menu button -->
+            <button id="menu-btn" class="md:hidden text-gray-700">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-6 py-4 space-y-3">
+            <a href="#inicio" class="block text-gray-600 hover:text-indigo-600">Inicio</a>
+            <a href="#modulos" class="block text-gray-600 hover:text-indigo-600">Módulos</a>
+            <a href="#beneficios" class="block text-gray-600 hover:text-indigo-600">Beneficios</a>
+            <a href="#precios" class="block text-gray-600 hover:text-indigo-600">Precios</a>
+            <a href="#precios" class="block text-center bg-indigo-600 text-white px-6 py-2.5 rounded-full text-sm font-semibold">Quiero Inscribirme</a>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section id="inicio" class="hero-gradient min-h-screen flex items-center pt-20 relative overflow-hidden">
+        <!-- Decorative circles -->
+        <div class="absolute top-20 left-10 w-72 h-72 bg-purple-500/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 right-10 w-96 h-96 bg-indigo-500/10 rounded-full blur-3xl"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-violet-500/5 rounded-full blur-3xl"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left">
+                    <div class="inline-block bg-white/10 backdrop-blur-sm text-indigo-200 text-xs font-semibold px-4 py-2 rounded-full mb-6 border border-white/10">
+                        🚀 Lanzamiento 2026
+                    </div>
+                    <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold text-white leading-tight mb-6">
+                        Domina la
+                        <span class="gradient-text">Inteligencia Artificial</span>
+                        desde cero
+                    </h1>
+                    <p class="text-gray-300 text-lg md:text-xl mb-8 max-w-xl mx-auto md:mx-0 leading-relaxed">
+                        Aprende Machine Learning, Deep Learning y NLP con proyectos reales. 
+                        De principiante a experto en 12 semanas.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                        <a href="#precios" class="bg-indigo-600 text-white px-8 py-4 rounded-full text-lg font-bold hover:bg-indigo-700 transition shadow-lg shadow-indigo-500/30 glow text-center">
+                            🎓 Empieza ahora
+                        </a>
+                        <a href="#modulos" class="border border-gray-500 text-gray-200 px-8 py-4 rounded-full text-lg font-semibold hover:bg-white/10 transition text-center">
+                            Ver temario
+                        </a>
+                    </div>
+                    <div class="flex items-center gap-6 mt-8 justify-center md:justify-start text-gray-400 text-sm">
+                        <div class="flex -space-x-2">
+                            <div class="w-8 h-8 rounded-full bg-indigo-400 border-2 border-white flex items-center justify-center text-xs font-bold text-white">A</div>
+                            <div class="w-8 h-8 rounded-full bg-purple-400 border-2 border-white flex items-center justify-center text-xs font-bold text-white">M</div>
+                            <div class="w-8 h-8 rounded-full bg-pink-400 border-2 border-white flex items-center justify-center text-xs font-bold text-white">L</div>
+                            <div class="w-8 h-8 rounded-full bg-blue-400 border-2 border-white flex items-center justify-center text-xs font-bold text-white">+</div>
+                        </div>
+                        <span>Más de <strong class="text-white">2,500+</strong> estudiantes ya se inscribieron</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex justify-center">
+                    <div class="relative">
+                        <div class="w-80 h-80 rounded-2xl hero-gradient border border-white/10 shadow-2xl flex items-center justify-center glow">
+                            <div class="text-center">
+                                <div class="text-6xl mb-4">🤖</div>
+                                <div class="text-white font-bold text-xl">IA para Todos</div>
+                                <div class="text-gray-400 text-sm mt-1">12 semanas · 100% online</div>
+                            </div>
+                        </div>
+                        <!-- Floating badges -->
+                        <div class="absolute -top-4 -right-4 bg-white rounded-xl p-3 shadow-xl">
+                            <div class="text-2xl">⭐</div>
+                            <div class="text-xs font-bold mt-1">4.9/5</div>
+                        </div>
+                        <div class="absolute -bottom-4 -left-4 bg-green-50 rounded-xl p-3 shadow-xl border border-green-100">
+                            <div class="text-green-600 font-bold text-sm">✅ Certificado</div>
+                            <div class="text-xs text-gray-500">Al completar el curso</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== STATS BANNER ===== -->
+    <section class="bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-10">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-3xl md:text-4xl font-extrabold gradient-text">2,500+</div>
+                    <div class="text-gray-500 text-sm mt-1">Estudiantes</div>
+                </div>
+                <div>
+                    <div class="text-3xl md:text-4xl font-extrabold gradient-text">4.9</div>
+                    <div class="text-gray-500 text-sm mt-1">Calificación</div>
+                </div>
+                <div>
+                    <div class="text-3xl md:text-4xl font-extrabold gradient-text">12</div>
+                    <div class="text-gray-500 text-sm mt-1">Semanas</div>
+                </div>
+                <div>
+                    <div class="text-3xl md:text-4xl font-extrabold gradient-text">100%</div>
+                    <div class="text-gray-500 text-sm mt-1">Online</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MÓDULOS (TEMARIO) ===== -->
+    <section id="modulos" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-indigo-600 font-semibold text-sm uppercase tracking-widest">Temario</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold mt-3 mb-4">
+                    ¿Qué aprenderás?
+                </h2>
+                <p class="text-gray-500 max-w-2xl mx-auto text-lg">
+                    12 módulos diseñados para llevarte de 0 a experto en Inteligencia Artificial.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Module 1 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 card-hover transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-100 flex items-center justify-center text-indigo-600 font-bold text-lg mb-4">01</div>
+                    <h3 class="font-bold text-lg mb-2">Fundamentos de IA</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Historia, tipos de IA, ética y aplicaciones en el mundo real.</p>
+                </div>
+                <!-- Module 2 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 card-hover transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-purple-100 flex items-center justify-center text-purple-600 font-bold text-lg mb-4">02</div>
+                    <h3 class="font-bold text-lg mb-2">Python para IA</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">NumPy, Pandas, Matplotlib y las herramientas esenciales.</p>
+                </div>
+                <!-- Module 3 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 card-hover transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-pink-100 flex items-center justify-center text-pink-600 font-bold text-lg mb-4">03</div>
+                    <h3 class="font-bold text-lg mb-2">Estadística y Probabilidad</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Fundamentos matemáticos para entender los modelos de IA.</p>
+                </div>
+                <!-- Module 4 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 card-hover transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center text-blue-600 font-bold text-lg mb-4">04</div>
+                    <h3 class="font-bold text-lg mb-2">Machine Learning</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Regresión, clasificación, clustering y árboles de decisión.</p>
+                </div>
+                <!-- Module 5 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 card-hover transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-green-100 flex items-center justify-center text-green-600 font-bold text-lg mb-4">05</div>
+                    <h3 class="font-bold text-lg mb-2">Deep Learning</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Redes neuronales, TensorFlow, PyTorch y CNN.</p>
+                </div>
+                <!-- Module 6 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 card-hover transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-orange-100 flex items-center justify-center text-orange-600 font-bold text-lg mb-4">06</div>
+                    <h3 class="font-bold text-lg mb-2">Procesamiento de Lenguaje Natural</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">NLP, transformers, BERT y GPT. Crea tu propio chatbot.</p>
+                </div>
+                <!-- Module 7 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 card-hover transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-teal-100 flex items-center justify-center text-teal-600 font-bold text-lg mb-4">07</div>
+                    <h3 class="font-bold text-lg mb-2">Visión por Computadora</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">OpenCV, detección de objetos, YOLO y GANs.</p>
+                </div>
+                <!-- Module 8 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 card-hover transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-red-100 flex items-center justify-center text-red-600 font-bold text-lg mb-4">08</div>
+                    <h3 class="font-bold text-lg mb-2">MLOps y Despliegue</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Docker, APIs con FastAPI, cloud deployment y monitoreo.</p>
+                </div>
+                <!-- Module 9 -->
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 card-hover transition-all duration-300">
+                    <div class="w-12 h-12 rounded-xl bg-cyan-100 flex items-center justify-center text-cyan-600 font-bold text-lg mb-4">09</div>
+                    <h3 class="font-bold text-lg mb-2">Proyecto Final</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed">Desarrolla tu propia aplicación de IA de principio a fin.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BENEFICIOS ===== -->
+    <section id="beneficios" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-indigo-600 font-semibold text-sm uppercase tracking-widest">Beneficios</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold mt-3 mb-4">
+                    ¿Por qué elegir este curso?
+                </h2>
+                <p class="text-gray-500 max-w-2xl mx-auto text-lg">
+                    Todo lo que necesitas para convertirte en un profesional de la IA.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="text-center">
+                    <div class="w-16 h-16 rounded-2xl bg-indigo-100 flex items-center justify-center mx-auto mb-5">
+                        <svg class="w-8 h-8 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">100% Práctico</h3>
+                    <p class="text-gray-500 leading-relaxed">Proyectos reales con datasets actualizados. Aprende haciendo, no solo teoría.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 rounded-2xl bg-purple-100 flex items-center justify-center mx-auto mb-5">
+                        <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Comunidad Activa</h3>
+                    <p class="text-gray-500 leading-relaxed">Acceso a Discord exclusivo con mentores y compañeros de todo el mundo.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 rounded-2xl bg-pink-100 flex items-center justify-center mx-auto mb-5">
+                        <svg class="w-8 h-8 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Certificación</h3>
+                    <p class="text-gray-500 leading-relaxed">Certificado avalado por 4Geeks Academy al completar todos los módulos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== INSTRUCTOR ===== -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <div class="w-full aspect-square max-w-md mx-auto rounded-3xl hero-gradient border border-white/10 shadow-2xl flex items-center justify-center">
+                        <div class="text-center">
+                            <div class="text-7xl mb-4">👨‍🏫</div>
+                            <div class="text-white font-bold text-2xl">Juan Carlos</div>
+                            <div class="text-indigo-300 mt-1">Instructor Senior de IA</div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <span class="text-indigo-600 font-semibold text-sm uppercase tracking-widest">Instructor</span>
+                    <h2 class="text-3xl md:text-5xl font-extrabold mt-3 mb-6">
+                        Aprende de un <span class="gradient-text">experto</span>
+                    </h2>
+                    <p class="text-gray-500 text-lg leading-relaxed mb-6">
+                        Juan Carlos es Ingeniero en Machine Learning con más de 10 años de experiencia 
+                        en empresas como Google, Meta y startups de Silicon Valley. Ha enseñado a más 
+                        de 5,000 estudiantes en todo el mundo.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3">
+                            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            <span class="text-gray-600">Ex-ingeniero en <strong>Google AI</strong></span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            <span class="text-gray-600">PhD en Computer Science - <strong>MIT</strong></span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <svg class="w-5 h-5 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            <span class="text-gray-600"><strong>+5,000</strong> estudiantes formados</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-indigo-600 font-semibold text-sm uppercase tracking-widest">Testimonios</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold mt-3 mb-4">
+                    Lo que dicen nuestros estudiantes
+                </h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100">
+                    <div class="flex text-yellow-400 mb-4">⭐⭐⭐⭐⭐</div>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        "Este curso transformó mi carrera. Pasé de no saber nada de IA a conseguir 
+                        trabajo como ML Engineer en 4 meses."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-indigo-200 flex items-center justify-center font-bold text-indigo-700">M</div>
+                        <div>
+                            <div class="font-semibold">María García</div>
+                            <div class="text-sm text-gray-400">ML Engineer @ Rappi</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100">
+                    <div class="flex text-yellow-400 mb-4">⭐⭐⭐⭐⭐</div>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        "La mejor inversión de mi carrera. Los proyectos prácticos y el soporte de 
+                        la comunidad son increíbles."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-purple-200 flex items-center justify-center font-bold text-purple-700">C</div>
+                        <div>
+                            <div class="font-semibold">Carlos López</div>
+                            <div class="text-sm text-gray-400">Data Scientist @ Mercado Libre</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100">
+                    <div class="flex text-yellow-400 mb-4">⭐⭐⭐⭐⭐</div>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        "La forma de explicar conceptos complejos de manera sencilla es lo mejor 
+                        del curso. 100% recomendado."
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-pink-200 flex items-center justify-center font-bold text-pink-700">A</div>
+                        <div>
+                            <div class="font-semibold">Ana Martínez</div>
+                            <div class="text-sm text-gray-400">AI Researcher @ CINVESTAV</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRICING ===== -->
+    <section id="precios" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-indigo-600 font-semibold text-sm uppercase tracking-widest">Precios</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold mt-3 mb-4">
+                    Invierte en tu futuro
+                </h2>
+                <p class="text-gray-500 max-w-2xl mx-auto text-lg">
+                    Elige el plan que mejor se adapte a tus necesidades.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Plan Básico -->
+                <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-sm hover:shadow-xl transition-all duration-300">
+                    <h3 class="font-bold text-xl mb-2">Básico</h3>
+                    <p class="text-gray-400 text-sm mb-6">Para empezar tu viaje en IA</p>
+                    <div class="mb-6">
+                        <span class="text-4xl font-extrabold">$49</span>
+                        <span class="text-gray-400">/mes</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <svg class="w-4 h-4 text-green-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Acceso a todos los módulos
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <svg class="w-4 h-4 text-green-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Ejercicios prácticos
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <svg class="w-4 h-4 text-green-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Certificado digital
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-400">
+                            <svg class="w-4 h-4 text-gray-300 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                            Mentorías en vivo
+                        </li>
+                    </ul>
+                    <a href="#" class="block w-full text-center border-2 border-indigo-600 text-indigo-600 py-3 rounded-full font-semibold hover:bg-indigo-50 transition">
+                        Elegir plan
+                    </a>
+                </div>
+
+                <!-- Plan Pro (Recomendado) -->
+                <div class="bg-white rounded-3xl p-8 border-2 border-indigo-600 shadow-xl scale-105 relative">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-indigo-600 text-white text-xs font-bold px-4 py-1.5 rounded-full">
+                        MÁS POPULAR
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Pro</h3>
+                    <p class="text-gray-400 text-sm mb-6">La experiencia completa</p>
+                    <div class="mb-6">
+                        <span class="text-4xl font-extrabold">$79</span>
+                        <span class="text-gray-400">/mes</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <svg class="w-4 h-4 text-green-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Todo lo del plan Básico
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <svg class="w-4 h-4 text-green-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Mentorías en vivo semanales
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <svg class="w-4 h-4 text-green-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Proyectos con datasets reales
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <svg class="w-4 h-4 text-green-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Comunidad Discord exclusiva
+                        </li>
+                    </ul>
+                    <a href="#" class="block w-full text-center bg-indigo-600 text-white py-3 rounded-full font-semibold hover:bg-indigo-700 transition shadow-lg shadow-indigo-200">
+                        Elegir plan
+                    </a>
+                </div>
+
+                <!-- Plan Empresa -->
+                <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-sm hover:shadow-xl transition-all duration-300">
+                    <h3 class="font-bold text-xl mb-2">Empresa</h3>
+                    <p class="text-gray-400 text-sm mb-6">Para equipos y organizaciones</p>
+                    <div class="mb-6">
+                        <span class="text-4xl font-extrabold">$199</span>
+                        <span class="text-gray-400">/mes</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <svg class="w-4 h-4 text-green-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Todo lo del plan Pro
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <svg class="w-4 h-4 text-green-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Hasta 10 usuarios
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <svg class="w-4 h-4 text-green-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Dashboard de progreso
+                        </li>
+                        <li class="flex items-center gap-2 text-sm text-gray-600">
+                            <svg class="w-4 h-4 text-green-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                            Soporte prioritario 24/7
+                        </li>
+                    </ul>
+                    <a href="#" class="block w-full text-center border-2 border-indigo-600 text-indigo-600 py-3 rounded-full font-semibold hover:bg-indigo-50 transition">
+                        Contactar
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA FINAL ===== -->
+    <section class="hero-gradient py-20 relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-purple-500/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 w-80 h-80 bg-indigo-500/10 rounded-full blur-3xl"></div>
+        <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+            <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-6">
+                ¿Listo para dominar la IA?
+            </h2>
+            <p class="text-gray-300 text-lg md:text-xl mb-8 max-w-2xl mx-auto">
+                Únete a miles de estudiantes que ya están transformando su futuro. 
+                Comienza hoy y obtén acceso de por vida.
+            </p>
+            <a href="#precios" class="inline-block bg-white text-indigo-700 px-10 py-4 rounded-full text-lg font-bold hover:bg-gray-100 transition shadow-2xl">
+                🚀 Comienza ahora
+            </a>
+            <p class="text-gray-400 text-sm mt-4">Sin compromiso. Cancela cuando quieras.</p>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-8 h-8 rounded-lg hero-gradient flex items-center justify-center">
+                            <span class="text-white font-bold text-sm">IA</span>
+                        </div>
+                        <span class="font-bold text-lg text-white">Curso<span class="gradient-text">IA</span></span>
+                    </div>
+                    <p class="text-sm leading-relaxed">El curso definitivo para aprender Inteligencia Artificial desde cero.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Curso</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#modulos" class="hover:text-white transition">Temario</a></li>
+                        <li><a href="#precios" class="hover:text-white transition">Precios</a></li>
+                        <li><a href="#" class="hover:text-white transition">FAQ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Compañía</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white transition">Sobre nosotros</a></li>
+                        <li><a href="#" class="hover:text-white transition">Blog</a></li>
+                        <li><a href="#" class="hover:text-white transition">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Síguenos</h4>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-indigo-600 transition">
+                            <span class="text-sm">🐦</span>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-indigo-600 transition">
+                            <span class="text-sm">💼</span>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-indigo-600 transition">
+                            <span class="text-sm">📺</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-10 pt-8 text-center text-sm">
+                <p>© 2026 CursoIA. Todos los derechos reservados. Hecho con ❤️ para la comunidad de 4Geeks Academy.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== MOBILE MENU TOGGLE ===== -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        // Close menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+</html>
